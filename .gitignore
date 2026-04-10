@@ -1,0 +1,22 @@
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Data (too large for git) ──
+data/*.csv
+data/*.xlsx
+data/*.json
+
+# ── Logs ──
+logs/*.log
+
+# ── IDE / OS ──
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ── Archive of old experimental files ──
+_archive/
